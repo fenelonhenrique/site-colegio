@@ -1,0 +1,435 @@
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.cabecalho {
+    background-color: #12355b;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 6%;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+.logo h1 {
+    font-size: 24px;
+}
+
+.logo p {
+    font-size: 13px;
+}
+
+
+/* =====================================
+   MENU
+===================================== */
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ffd166;
+}
+
+
+/* =====================================
+   BOTÃO TEMA
+===================================== */
+
+.botao-tema {
+    border: none;
+
+    background-color: transparent;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+
+/* =====================================
+   SEÇÃO PRINCIPAL
+===================================== */
+
+.hero {
+    min-height: 600px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)
+        ),
+        url("../imagens/fachada.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+.hero-conteudo {
+    max-width: 700px;
+    padding: 30px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+
+/* =====================================
+   BOTÕES
+===================================== */
+
+.botao {
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    background-color: #ffd166;
+
+    color: #222;
+
+    text-decoration: none;
+
+    border: none;
+    border-radius: 5px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   SEÇÕES
+===================================== */
+
+.secao {
+    padding: 80px 8%;
+
+    max-width: 1300px;
+
+    margin: auto;
+}
+
+.secao h2 {
+    text-align: center;
+
+    font-size: 34px;
+
+    margin-bottom: 20px;
+
+    color: #12355b;
+}
+
+.descricao-secao {
+    text-align: center;
+
+    margin-bottom: 40px;
+}
+
+
+/* =====================================
+   SOBRE
+===================================== */
+
+.sobre-conteudo {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 40px;
+
+    align-items: center;
+}
+
+.sobre-conteudo img {
+    width: 100%;
+
+    border-radius: 10px;
+}
+
+
+/* =====================================
+   CARDS
+===================================== */
+
+.cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.1);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+
+    height: 200px;
+
+    object-fit: cover;
+}
+
+.card-conteudo {
+    padding: 20px;
+}
+
+.card-conteudo h3 {
+    margin-bottom: 10px;
+
+    color: #12355b;
+}
+
+
+/* =====================================
+   PROJETOS
+===================================== */
+
+.projetos {
+    max-width: none;
+
+    background-color: #e9f1f8;
+}
+
+.projetos-container {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 30px;
+}
+
+.projeto {
+    background-color: white;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border-radius: 10px;
+}
+
+.projeto span {
+    font-size: 40px;
+}
+
+.projeto h3 {
+    color: #12355b;
+
+    margin: 15px 0;
+}
+
+
+/* =====================================
+   GALERIA
+===================================== */
+
+.galeria {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 15px;
+}
+
+.galeria img {
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.03);
+}
+
+
+/* =====================================
+   FORMULÁRIO
+===================================== */
+
+.contato {
+    max-width: 800px;
+}
+
+#formularioContato {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+#formularioContato input,
+#formularioContato textarea {
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+}
+
+#formularioContato .botao {
+    margin-top: 10px;
+}
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+.rodape {
+    background-color: #12355b;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+
+/* =====================================
+   MODO ESCURO
+===================================== */
+
+body.modo-escuro {
+    background-color: #1b1b1b;
+
+    color: #eee;
+}
+
+body.modo-escuro .card,
+body.modo-escuro .projeto {
+    background-color: #2a2a2a;
+}
+
+body.modo-escuro .secao h2,
+body.modo-escuro .card-conteudo h3,
+body.modo-escuro .projeto h3 {
+    color: #ffd166;
+}
+
+body.modo-escuro .projetos {
+    background-color: #222;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 800px) {
+
+    .cabecalho {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .sobre-conteudo {
+        grid-template-columns: 1fr;
+    }
+
+}
